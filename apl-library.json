@@ -1,0 +1,20 @@
+{
+  "name": "panzi_json_logic",
+  "package": "panzi-json-logic",
+  "version": "1.0.0",
+  "title": "مكتبة panzi_json_logic — مكتبة json_logic للغة APL للغة APL",
+  "description": "مكتبة json_logic للغة APL. كلمات عربية للغة APL تلف حزمة json_logic.",
+  "entry": "panzi_json_logic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "panzi-json-logic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "panzi_json_logic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-panzi_json_logic"
+}
