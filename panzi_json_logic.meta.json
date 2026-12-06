@@ -1,0 +1,35 @@
+{
+ "lib": "panzi_json_logic",
+ "top": "json_logic",
+ "roots": [
+  "json_logic"
+ ],
+ "title": "مكتبة panzi_json_logic — مكتبة json_logic للغة APL للغة APL",
+ "funcs": 13,
+ "consts": 0,
+ "mods": [
+  "json_logic"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 0,
+ "names_added": 13,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/fix/panzi_json_logic_published.json",
+ "func_items": {
+  "جسون_إلى_نوميريك": "json_logic.to_numeric",
+  "جسون_جسون_لوجيك": "json_logic.jsonLogic",
+  "جسون_جلب_فار": "json_logic.get_var",
+  "جسون_زائد": "json_logic.plus",
+  "جسون_سوفت_يكوالس": "json_logic.soft_equals",
+  "جسون_ليس": "json_logic.less",
+  "جسون_ليس_ور_يكوال": "json_logic.less_or_equal",
+  "جسون_ميرج": "json_logic.merge",
+  "جسون_ميسينج": "json_logic.missing",
+  "جسون_ميسينج_سوم": "json_logic.missing_some",
+  "جسون_ناقص": "json_logic.minus",
+  "جسون_هارد_يكوالس": "json_logic.hard_equals",
+  "جسون_يف": "json_logic.if_"
+ },
+ "const_items": {}
+}
