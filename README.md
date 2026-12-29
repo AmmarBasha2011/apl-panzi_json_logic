@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة panzi_json_logic للغة APL
 
 مكتبة json_logic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_logic`.
